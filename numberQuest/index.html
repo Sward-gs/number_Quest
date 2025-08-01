@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Number Quest</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Number Quest 🎲</h1>
+    <div id="theme-picker">
+      <button onclick="setTheme('light')">☀️</button>
+      <button onclick="setTheme('dark')">🌙</button>
+    </div>
+    
+    <main id="game-area">
+      <label for="range-max">Pick a range:</label>
+      <input id="range-min" type="number" value="1" min="1" /> to
+      <input id="range-max" type="number" value="100" min="2"/>
+      <button id="set-range">Set</button>
+
+      <div id="difficulty">
+        <button onclick="setDifficulty('easy')">Easy</button>
+        <button onclick="setDifficulty('medium')">Medium</button>
+        <button onclick="setDifficulty('hard')">Hard</button>
+      </div>
+
+      <p id="status"></p>
+
+      <div>
+        <input id="guess" type="number" placeholder="Enter your guess"/>
+        <button id="guess-btn">Guess</button>
+      </div>
+      <div id="hint"></div>
+      <div id="feedback-bar"></div>
+      <div id="timer"></div>
+      <button id="reset-btn">Reset</button>
+      <button id="show-number">Reveal Number</button>
+    </main>
+
+    <section id="scoreboard">
+      <p>Wins: <span id="wins">0</span></p>
+      <p>Losses: <span id="losses">0</span></p>
+      <p>Attempts Left: <span id="attempts"></span></p>
+    </section>
+
+    <div id="share-btn">
+      <button onclick="shareScore()">Share</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
